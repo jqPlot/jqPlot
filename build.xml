@@ -12,8 +12,12 @@
     <property file="dist.props" />
     
     <!-- misc. properties -->
-    <property description="YUICompressor" name="YUICompressor" value="extras/yuicompressor-2.4.7.jar" />
-    <loadfile description="Version to build" property="version" srcfile="version.txt" />
+    <property description="YUICompressor" name="YUICompressor" value="extras/yuicompressor-2.4.8.jar" />
+    <loadfile description="Version to build" property="version" srcfile="version.txt">
+        <filterchain>
+            <striplinebreaks/>
+        </filterchain>
+    </loadfile>
     <loadfile description="Copyright and license" property="copyright" srcfile="copyright.txt" />
     <loadfile description="Minified copyright" property="copyrightmin" srcfile="copyright_min.txt" />
     <condition property="ND" value="${basedir}/extras/NaturalDocs/NaturalDocs.bat" else="${basedir}/extras/NaturalDocs/NaturalDocs">
